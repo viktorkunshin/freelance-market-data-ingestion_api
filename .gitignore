@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local raw artifacts (do not commit)
+raw_pages/
+raw_api/
+
+# Optional: keep HTML snapshots out of git (raw pages are large and can contain anti-bot content)
+*.html
+
+

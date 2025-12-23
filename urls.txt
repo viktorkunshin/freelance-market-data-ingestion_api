@@ -1,0 +1,40 @@
+# One URL per line. Lines starting with "#" are ignored.
+
+# apply (job details, visitor)
+https://www.upwork.com/freelance-jobs/apply/Data-Analyst-Contract-Education-Technology_~022003208486234946761/
+
+# search (jobs search UI)
+https://www.upwork.com/nx/search/jobs/?q=data%20analysis&sort=recency
+
+# category (category landing)
+https://www.upwork.com/freelance-jobs/data-analysis/
+
+# category (another category)
+https://www.upwork.com/freelance-jobs/data-science/
+
+# other (home)
+https://www.upwork.com/
+
+# other (legal)
+https://www.upwork.com/legal
+
+https://www.upwork.com/freelance-jobs/apply/Senior-Power-Tableau-Expert-Needed-for-Advanced-Analytics-Reporting-~022003556018346450708
+https://www.upwork.com/freelance-jobs/apply/Excel-Reporting-Specialist-for-Audit-Report-Creation-replicate-~022003553008997268370
+https://www.upwork.com/freelance-jobs/apply/LinkedIn-Data-Scraper-Executive-Contacts-~022003549390504609693
+https://www.upwork.com/freelance-jobs/apply/Data-Collection-From-Control4-Dealer-Website-~022003547883556653184
+https://www.upwork.com/freelance-jobs/apply/Data-Analyst-Needed-for-Insights-and-Reporting-~022003538694194743197
+https://www.upwork.com/freelance-jobs/apply/Apple-Health-CSV-Looker-Studio-Dashboard-Health-Analytics-~022003526861371099037
+https://www.upwork.com/freelance-jobs/apply/Monday-CRM-Expert-Sales-Dashboard-Setup-~022003517996604737437
+https://www.upwork.com/freelance-jobs/apply/Build-Tiered-Equipment-Billing-Time-Materials-Job-Costing-System-~022003506021019057042
+https://www.upwork.com/freelance-jobs/apply/Data-Center-development-excel-model-~022003504748132190109
+https://www.upwork.com/freelance-jobs/apply/Fix-finalize-Excel-Partner-KPI-Tracker-make-100-working-Google-Sheets-~022003500115460507549
+https://www.upwork.com/freelance-jobs/apply/Looker-Studio-amp-Funnel-Expert-Make-Updates-Existing-Dashboards-and-span-class-highlight-Data-span-Sources-~022003491583017240477
+https://www.upwork.com/freelance-jobs/apply/Brand-Research-Assistant-Lapsed-Dormant-Brands-Portfolio-Research-~022003491297364166557
+https://www.upwork.com/freelance-jobs/apply/Data-Collection-Specialist-for-Machine-Learning-Deepfake-Detection-~022003489200227409684
+https://www.upwork.com/freelance-jobs/apply/Web-Analyst-12_11_25AH-~022003484566580531673
+https://www.upwork.com/freelance-jobs/apply/Automation-Expert-Needed-for-Customer-Service-Inventory-Forecasting-~022003477367475843821
+https://www.upwork.com/freelance-jobs/apply/Financial-Data-Import-Process-Development-for-Amazon-~022003476255873339865
+https://www.upwork.com/freelance-jobs/apply/Google-Sheets-Dashboard--~022003474191938925293
+https://www.upwork.com/freelance-jobs/apply/Real-Estate-Investment-Expert-Needed-Build-ROI-and-Deal-Analysis-Formula-for-Model-~022003471143033541081
+https://www.upwork.com/freelance-jobs/apply/Build-out-Business-Dashboard-Using-Looker-Studio-~022003470622523306733
+https://www.upwork.com/freelance-jobs/apply/Web-Scraping-~022003465322645224649
